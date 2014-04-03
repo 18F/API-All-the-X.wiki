@@ -7,5 +7,7 @@ Resources
 Hosted Tools
 
 Activity
+1 blogpost every 2x weeks 
+1 case study/month 
 
  
