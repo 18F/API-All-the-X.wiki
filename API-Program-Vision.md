@@ -10,3 +10,10 @@ What is missing from the complete vision of this API program look like?
 
 ## Other Resources  
 one page primers for executives, security folks, etc.  
+Targeted information on write APIs
+
+
+## Loose Ideas
+Scraperwiki as an api 
+g: free hosted couchdb
+g: apache couchdb
