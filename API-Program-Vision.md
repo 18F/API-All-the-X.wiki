@@ -11,9 +11,14 @@ What is missing from the complete vision of this API program look like?
 ## Other Resources  
 one page primers for executives, security folks, etc.  
 Targeted information on write APIs
+Better means ffor public to request APIs 
 
 
 ## Loose Ideas
 Scraperwiki as an api 
 g: free hosted couchdb
 g: apache couchdb
+template APIs 
+mashups of government APIs from programmableweb, APIHub, etc.  
+add to notes on howto.gov/api, e.g. site:agency.gov inurl:developer or api; also site:.gov intitle:developers and the like
+
