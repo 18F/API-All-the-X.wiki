@@ -23,4 +23,5 @@ g: apache couchdb
 template APIs 
 mashups of government APIs from programmableweb, APIHub, etc.  
 add to notes on howto.gov/api, e.g. site:agency.gov inurl:developer or api; also site:.gov intitle:developers and the like
+process for ensuring that new folks hear about api listserve
 
