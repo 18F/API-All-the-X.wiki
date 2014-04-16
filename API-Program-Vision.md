@@ -16,7 +16,7 @@ Regular GSA-wide and OCSIT program update and/or beginner course
 one page primers for executives, security folks, etc.  
 Targeted information on write APIs
 Better means ffor public to request APIs 
-
+How to opensource your design process? 
 
 ## Loose Ideas and Notes  
 Scraperwiki as an api 
@@ -43,7 +43,8 @@ Start an effort to grow out the fundamental government APIs that make sense, e.g
 Code for agencies to use on /developer pages to create a presentation layer from either their data.json file or our json file
 www.fedapai.com
 https://simperium.com/
-
+www.dreamfactory.com
+embedding github issues or stacktack/stack overflow
 
 
 
