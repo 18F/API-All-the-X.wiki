@@ -18,6 +18,15 @@ Targeted information on write APIs
 Better means ffor public to request APIs 
 How to opensource your design process? 
 
+Add in this framing for the webinars - 
+APIs 101 - An Introduction (July 19, 2012)
+APIs 201 - Two Three Case Studies (Aug. 23 2012, 11am, Sept. 5, 1-2)
+APIs 202 - Two Case Studies (Sept. 19 2012, 2:30pm)
+APIs 301 - Advanced Operations (Oct. 11 2012, 11am)
+APIs 302 - Advanced Technical Overview (Oct. 25  2012, 11am)
+APIs 303 - Advanced Strategic Overview - The Digital Government Strategy, APIs, and You (Nov. 27, 2012, 3pm)
+
+
 ## Loose Ideas and Notes  
 Scraperwiki as an api 
 scale out followup use of DOL's SDKs
