@@ -55,6 +55,9 @@ https://simperium.com/
 www.dreamfactory.com
 embedding github issues or stacktack/stack overflow
 OS code here - http://www.3scale.net/api-management/api-proxy-for-api-traffic-management-by-3scale/
+http://apigrove.net/
 
+Research YML->restful API
+Deprecated?  http://ben.balter.com/jekyll-restful-api-generator/
 
-
+Consume the code libraries listed here - https://docs.google.com/a/gsa.gov/spreadsheet/ccc?key=0ApYSf7I7ay5hdGFuU3htM3VrSWJLRDBxajVYbm85UWc&authkey=COPonIkM&hl=en_US&authkey=COPonIkM#gid=0
