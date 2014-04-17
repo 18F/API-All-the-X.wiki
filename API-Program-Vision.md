@@ -11,6 +11,8 @@ Monthly newsletter to listserve
 Online office hours? I think no, but am not sure.  
 Comment on agency blogposts about APIs 
 Regular GSA-wide and OCSIT program update and/or beginner course 
+Plot out the full rollout and outreach plan.
+Plot out a robust demand-generation plan
 
 ## Other Resources  
 one page primers for executives, security folks, etc.  
