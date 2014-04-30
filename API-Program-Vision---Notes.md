@@ -18,6 +18,7 @@ Plot out a robust demand-generation plan
 one page primers for executives, security folks, etc.  
 Targeted information on write APIs
 Better means ffor public to request APIs 
+template expansive documentation in markdown 
 How to opensource your design process? 
 
 Add in this framing for the webinars - 
