@@ -3,6 +3,7 @@ What is missing from the complete vision of this API program look like?
 
 ## Hosted Tools  
 gov only instance of http://jsonp.jit.su/ 
+Load Testing for APIs - note thread with Justin and Cloudwatch
 
 ## Activity  
 1 blogpost every 2x weeks   
