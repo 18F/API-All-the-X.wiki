@@ -17,6 +17,8 @@ Plot out the full rollout and outreach plan.
 Plot out a robust demand-generation plan
 
 ## Other Resources  
+show how easy it is to make a visualization from elasticsearch using kibana  (e.g. usasearch, openfda)
+
 one page primers for executives, security folks, etc.  
 Targeted information on write APIs
 Better means ffor public to request APIs 
