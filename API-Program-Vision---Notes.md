@@ -46,6 +46,7 @@ template APIs
 mashups of government APIs from programmableweb, APIHub, etc.  
 add to notes on howto.gov/api, e.g. site:agency.gov inurl:developer or api; also site:.gov intitle:developers and the like
 process for ensuring that new folks hear about api listserve
+process google analytics to consider what I should use it for
 factor in more wisdom from http://razor.occams.info/pubdocs/ogdmatmodel.html  
 more on how to deploy an API via cloud service like appfog
 deployd.com
