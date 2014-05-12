@@ -15,6 +15,7 @@ Comment on agency blogposts about APIs
 Regular GSA-wide and OCSIT program update and/or beginner course 
 Plot out the full rollout and outreach plan.
 Plot out a robust demand-generation plan
+code snippets for embedding API lists
 
 ## Other Resources  
 show how easy it is to make a visualization from elasticsearch using kibana  (e.g. usasearch, openfda)
