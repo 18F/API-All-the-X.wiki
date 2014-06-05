@@ -4,11 +4,12 @@ What is missing from the complete vision of this API program look like?
 # Model 18F Program
 
 * API.Data.gov
-* API.Data.gov Enterprise 
+* API.Data.gov Enterprise - $
 * Status Page 
-* API Load Testing 
-* API Production - Agency-Hosted
-* API Production - 18F-Hosted 
+* API Load Testing  - $
+* API Production - Consulting
+* API Production - Agency-Hosted - $
+* API Production - 18F-Hosted  - $
 
 
 
