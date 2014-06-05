@@ -9,7 +9,6 @@ What is missing from the complete vision of this API program look like?
 * API Load Testing  - $
 * API Production - Consulting
 * API Production - Agency-Hosted - $
-* API Production - 18F-Hosted  - $
 
 
 
