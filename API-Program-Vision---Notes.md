@@ -34,6 +34,7 @@ code snippets for embedding API lists
 show how easy it is to make a visualization from elasticsearch using kibana  (e.g. usasearch, openfda)
 google: "appication programming interface" site:reginfo.gov
 www.usda.gov/data.json
+process [Jed's spreadsheet model](https://docs.google.com/a/gsa.gov/spreadsheet/ccc?key=0Aof3E1-4As-adHJ4OTM0bDZIMmxuUzd3SlUxZDFTWWc#gid=0)
 
 https://twitter.com/ApiUsabilityTst
 consider a set of guides - like developer engagement, setting up api ux testing, what else? 
