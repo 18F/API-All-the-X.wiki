@@ -85,6 +85,7 @@ embedding github issues or stacktack/stack overflow
 OS code here - http://www.3scale.net/api-management/api-proxy-for-api-traffic-management-by-3scale/
 http://apigrove.net/
 
+check back for progress at https://github.com/wet-boew/wet-boew-api
 Research YML->restful API
 Deprecated?  http://ben.balter.com/jekyll-restful-api-generator/
 http://flatsheet.io/
