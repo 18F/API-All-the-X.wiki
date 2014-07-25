@@ -29,6 +29,7 @@ Regular GSA-wide and OCSIT program update and/or beginner course
 Plot out the full rollout and outreach plan.
 Plot out a robust demand-generation plan
 code snippets for embedding API lists
+http://www.publicapis.com/
 
 
 ## Other Resources  
