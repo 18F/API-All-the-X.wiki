@@ -32,6 +32,11 @@ code snippets for embedding API lists
 http://www.publicapis.com/
 
 
+Analytics on developer hub
+Look at site search, external search queries
+Do you have APIs for the most popular data services?
+
+
 ## Other Resources  
 show how easy it is to make a visualization from elasticsearch using kibana  (e.g. usasearch, openfda)
 google: "appication programming interface" site:reginfo.gov
