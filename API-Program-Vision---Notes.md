@@ -49,6 +49,7 @@ How to opensource your design process?
 http://apis.io/
 https://www.apitools.com/
 sheetlabs.com
+press list?
 
 Add in this framing for the webinars - 
 APIs 101 - An Introduction (July 19, 2012)
