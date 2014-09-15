@@ -95,6 +95,7 @@ www.dreamfactory.com
 embedding github issues or stacktack/stack overflow
 OS code here - http://www.3scale.net/api-management/api-proxy-for-api-traffic-management-by-3scale/
 http://apigrove.net/
+[NSFW API fan art](http://imgur.com/hV4gwcz)
 
 check back for progress at https://github.com/wet-boew/wet-boew-api
 Research YML->restful API
