@@ -85,6 +85,7 @@ https://import.io/
 http://ejohn.org/projects/rss2json/
 potential role of business objects 
 template APIs 
+http://api500.com/
 see if we can get on demand api support from agencies that offer IT services (see case studies gdoc)
 try google scripts and webshell
 Start an effort to grow out the fundamental government APIs that make sense, e.g. agencies, budget, ?
