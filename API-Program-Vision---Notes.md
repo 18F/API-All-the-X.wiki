@@ -35,7 +35,8 @@ http://www.programmableweb.com/category/government
 Analytics on developer hub
 Look at site search, external search queries
 Do you have APIs for the most popular data services?
-
+https://news.ycombinator.com/item?id=8521431
+http://jlord.github.io/sheetsee.js/
 
 ## Other Resources  
 show how easy it is to make a visualization from elasticsearch using kibana  (e.g. usasearch, openfda)
